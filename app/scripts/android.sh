@@ -28,6 +28,8 @@ class MainActivity : TauriActivity() {
   }
 }
 K
+# A new Android project comes with Tauri's logo, so ours goes over it.
+cp -R src-tauri/icons/android/. $main/res/; [ -f $main/res/mipmap-anydpi-v26/ic_launcher.xml ]
 # Notes may go in the phone's own backup. The GitHub sign-in may not.
 mkdir -p $main/res/xml
 echo '<?xml version="1.0" encoding="utf-8"?><full-backup-content><exclude domain="root" path="state"/></full-backup-content>' > $main/res/xml/backup.xml

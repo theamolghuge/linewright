@@ -65,6 +65,7 @@ npm install
 npx tauri build            # Mac, Windows or Linux, for the system you are on
 ./scripts/android.sh       # Android; the script says what it needs
 ./scripts/iphone.sh        # iPhone, unsigned; needs a Mac with Xcode
+node scripts/icons.mjs     # redraws the app icon in every size, for every system
 ./scripts/selftest.sh      # drives the real app in a scratch folder
 npm test && cargo test -p linewright-core
 ```
