@@ -139,7 +139,8 @@ jobs:
 
   publish:
     needs: [linux, windows, mac, android, iphone]
-    if: (inputs.only == '' || inputs.only == 'all') && (github.ref_type == 'tag' || github.ref_name == github.event.repository.default_branch)
+    # One that fails, or that GitHub has no machine for, doesn't hold up the others. Its last good build stays up.
+    if: always() && contains(needs.*.result, 'success') && (inputs.only == '' || inputs.only == 'all') && (github.ref_type == 'tag' || github.ref_name == github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions: { contents: write }
