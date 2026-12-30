@@ -64,6 +64,17 @@ jobs:
         run: ./scripts/selftest.sh || { tail -40 /tmp/linewright-build.log; exit 1; }
       - run: npx tauri build --ci --bundles nsis
       - run: mkdir out && cp target/release/bundle/nsis/*.exe out/Linewright-Windows.exe
+      - name: Check the app and its installer have our icon
+        shell: python
+        run: |
+          import struct
+          ico = open("src-tauri/icons/icon.ico", "rb").read()
+          sizes = [struct.unpack_from("<II", ico, 6 + 16 * i + 8) for i in range(struct.unpack_from("<H", ico, 4)[0])]
+          for path in ("target/release/linewright.exe", "out/Linewright-Windows.exe"):
+              exe = open(path, "rb").read()
+              found = sum(ico[at:at + size] in exe for size, at in sizes)
+              print(path, found, "of", len(sizes), "sizes")
+              if found < len(sizes): raise SystemExit(f"::error::{path} is missing the icon")
       - uses: actions/upload-artifact@v7
         with: { name: Windows, path: app/out/*, if-no-files-found: error, retention-days: 3 }
 
