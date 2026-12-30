@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta name="theme-color" content="#eceef4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1f24" media="(prefers-color-scheme: dark)">
+<title>Linewright</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<aside id="side" aria-label="Sidebar">
+  <div class="head" data-tauri-drag-region><button id="files" class="round" data-icon="menu"></button></div>
+  <button id="fresh" class="go" data-icon="edit" title="New entry"><span>New entry</span></button>
+  <button id="searchall" class="go" data-icon="search" title="Search"><span>Search</span></button>
+  <button id="homebutton" class="go" data-icon="home" title="Home"><span>Home</span></button>
+  <button id="notes" class="go" data-icon="folder" title="Notes and folders"><span>Notes</span></button>
+  <div class="section"><b>Notes</b><button id="addfolder" class="round" data-icon="create_new_folder" title="New folder" aria-label="New folder"></button></div>
+  <div id="tree" role="tree" aria-label="Notes"></div>
+  <button id="settingsbutton" class="go" data-icon="settings" title="Settings"><span>Settings</span></button>
+</aside>
+<main>
+  <header data-tauri-drag-region>
+    <button id="drawer" class="round" data-icon="menu" title="Menu" aria-label="Menu"></button>
+    <div id="tabs" role="tablist" aria-label="Open entries"></div><button id="plus" title="New entry" aria-label="New entry">+</button>
+    <div class="space" data-tauri-drag-region></div>
+    <div id="tools"><span id="saved"></span><button id="sync" class="round" title="Sync with GitHub" aria-label="Sync with GitHub"></button><button id="preview"></button><button id="more" class="round" data-icon="more_vert" title="More" aria-label="More"></button></div>
+  </header>
+  <section id="page"><div id="home" tabindex="-1" aria-label="Home"></div></section>
+  <footer id="bar"><span id="words"></span><button id="timer" class="chip" hidden></button><button id="forward" class="chip on" title="Delete and undo are off. Click to turn them back on." data-icon="arrow_forward" aria-label="Turn off forward only" hidden><span>Forward only</span></button></footer>
+</main>
+<div id="shade"></div>
+<div id="menu" role="menu" hidden></div>
+<dialog id="finder" aria-label="Search"></dialog>
+<dialog id="settings" aria-label="Settings"></dialog>
+<dialog id="ask"><form method="dialog"><h1></h1><p></p><input autocomplete="off" autocapitalize="off" spellcheck="false"><div class="buttons"></div></form></dialog>
+<input id="picker" type="file" accept="image/*,video/*,audio/*" multiple hidden>
+<script type="module" src="main.js"></script>
+</body>
+</html>
