@@ -28,3 +28,7 @@ The Android and iPhone versions are early, and haven't been tried on real phones
 | [`.github/workflows`](.github/workflows) | Builds all five versions and publishes the website after each change. |
 
 Something not working? [Open an issue](https://github.com/theamolghuge/linewright/issues) and say which device you're using.
+
+## Licence
+
+[MIT](LICENSE). The icons are Google's Material Symbols, under [Apache 2.0](app/ui/icons-LICENSE.txt), and the website's typeface is Recursive, under the [SIL Open Font License](site/recursive-LICENSE.txt).
