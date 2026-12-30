@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Linewright, a quiet place to write</title>
+<meta name="description" content="A free writing app for Mac, Windows, Linux, Android and iPhone. Your notes are plain files in a folder you own.">
+<meta name="theme-color" content="#e4e8fb">
+<meta property="og:title" content="Linewright, a quiet place to write">
+<meta property="og:description" content="A free writing app for Mac, Windows, Linux, Android and iPhone. Your notes are plain files in a folder you own.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://theamolghuge.github.io/linewright/">
+<meta property="og:image" content="https://theamolghuge.github.io/linewright/shots/card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="recursive.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<body>
+<a class="skip" href="#note">Skip to the page</a>
+<header>
+  <a class="name" href="#note"><img src="icon.png" alt="" width="26" height="26">Linewright</a>
+  <nav aria-label="Page"><a href="#features">Features</a><a href="#download">Download</a><a href="#questions">Questions</a><a href="https://github.com/theamolghuge/linewright">Source</a></nav>
+  <button class="mode" type="button" hidden>Write</button>
+</header>
+<main id="note">
+  <section class="hero">
+    <h1>Linewright is a quiet place to write</h1>
+    <p class="lead">Open it and type. Your words save themselves as plain files, in a folder that belongs to you. It’s free, for Mac, Windows, Linux, Android and iPhone.</p>
+    <p class="go"><a class="button" id="get" href="#download">Download Linewright</a> <a href="#download">All downloads</a></p>
+    <p class="hint" hidden>This page is a note too. <button class="mode" type="button">Write</button> shows it the way you’d type it.</p>
+    <figure data-src="shots/preview.webp"><img src="shots/preview.webp" width="2160" height="1400" alt="Linewright with a travel note open: folders on the left, tabs along the top, and a page with a title, a picture of a sunset and a table of plans."></figure>
+  </section>
+
+  <h2 id="features">What it does</h2>
+
+  <section class="pair">
+    <div><h3>Type / when you need something</h3>
+    <p>A heading, a checklist, a table, today’s date. Type <code>/</code>, then a few letters, then Enter. Or select some words and a small bar offers bold, italic and links.</p></div>
+    <figure data-src="shots/slash.webp"><img loading="lazy" src="shots/slash.webp" width="1000" height="980" alt="A menu under the cursor listing Heading 1 to 4, plain text, lists and a checklist."></figure>
+  </section>
+
+  <section class="plain">
+    <h3>Write, then read</h3>
+    <p>One button turns your typing into a finished page and back, keeping your place. Whichever you choose stays on for every note. Checkboxes work while you read:</p>
+    <ul class="tasks">
+      <li><label><input type="checkbox" checked> Write the first line</label></li>
+      <li><label><input type="checkbox"> Write the second line</label></li>
+      <li><label><input type="checkbox"> Stop worrying about the first line</label></li>
+    </ul>
+  </section>
+
+  <section class="pair flip">
+    <div><h3>Link one note to another</h3>
+    <p>Type <code>[[</code> and pick a note. Click the link to go there. Any note can also show you which others point to it.</p></div>
+    <figure data-src="shots/links.webp"><img loading="lazy" src="shots/links.webp" width="1180" height="470" alt="Typing two square brackets and “pack” offers the note called Packing list."></figure>
+  </section>
+
+  <section class="wide">
+    <h3>Find a note by any word in it</h3>
+    <p>Search looks through every note as you type and opens the one you choose at the right line.</p>
+    <figure data-src="shots/find.webp"><img loading="lazy" src="shots/find.webp" width="1280" height="398" alt="Searching for “basil” finds a pasta recipe and a shopping list."></figure>
+  </section>
+
+  <section class="pair">
+    <div><h3>Your notes are files</h3>
+    <p>Each note is a Markdown file in ordinary folders. Open them in any other app, copy them, back them up. If you stop using Linewright, nothing needs exporting.</p>
+    <p>To have them on more than one device, connect a GitHub repository of your own. If a note changes in two places, both versions are kept.</p></div>
+    <figure data-src="shots/files.webp"><img class="tall" loading="lazy" src="shots/files.webp" width="496" height="860" alt="The sidebar, with folders called Journal, Learning, Library, Recipes, Travel and Work."></figure>
+  </section>
+
+  <section class="wide">
+    <h3>Start where you left off</h3>
+    <p>Home keeps your pinned and recent notes together.</p>
+    <figure data-src="shots/home.webp"><img loading="lazy" src="shots/home.webp" width="2160" height="1400" alt="The Home screen, with two pinned notes and a grid of recent ones."></figure>
+  </section>
+
+  <section class="plain">
+    <h3>And the small things</h3>
+    <ul>
+      <li><strong>Pictures, sound and video.</strong> Paste a picture or a YouTube link and it shows on the page.</li>
+      <li><strong>Writing timer.</strong> Pick a length and start. The buttons fade while you type.</li>
+      <li><strong>Forward only.</strong> Turns off delete and undo, for getting a first draft out.</li>
+      <li><strong>Light and dark.</strong> Follows your device, or stays the way you set it.</li>
+      <li><strong>Your typeface and size.</strong> Six typefaces on Mac and Windows, any size from 12 to 48.</li>
+    </ul>
+  </section>
+
+  <h2 id="download">Download</h2>
+  <p class="measure">These are always the newest build. The app isn’t registered with Apple or Microsoft yet, so your computer will ask whether you trust it the first time.</p>
+  <table>
+    <thead><tr><th scope="col">For</th><th scope="col">Get it</th><th scope="col">The first time</th></tr></thead>
+    <tbody>
+      <tr id="mac"><th scope="row">Mac</th><td><a href="https://github.com/theamolghuge/linewright/releases/download/latest/Linewright-Mac.dmg">Download for Mac</a></td><td>Needs macOS 12.3. Drag it to Applications and open it, then allow it in System Settings, under Privacy &amp; Security.</td></tr>
+      <tr id="windows"><th scope="row">Windows</th><td><a href="https://github.com/theamolghuge/linewright/releases/download/latest/Linewright-Windows.exe">Download for Windows</a></td><td>For Windows 10 and 11. If you see a blue warning, choose More info, then Run anyway.</td></tr>
+      <tr id="linux"><th scope="row">Linux</th><td><a href="https://github.com/theamolghuge/linewright/releases/download/latest/Linewright-Linux.AppImage">Download the AppImage</a> <a href="https://github.com/theamolghuge/linewright/releases/download/latest/Linewright-Linux.deb">.deb for Ubuntu and Debian</a> <a href="https://github.com/theamolghuge/linewright/releases/download/latest/Linewright-Linux.rpm">.rpm for Fedora</a></td><td>For 64-bit Intel and AMD, Ubuntu 22.04 or as recent. Make the AppImage executable, then open it.</td></tr>
+      <tr id="android"><th scope="row">Android</th><td><a href="https://github.com/theamolghuge/linewright/releases/download/latest/Linewright-Android.apk">Download for Android</a></td><td>An early version, not yet tried on a real phone. Needs Android 7. Open the file and allow the install.</td></tr>
+      <tr id="iphone"><th scope="row">iPhone</th><td><a href="https://github.com/theamolghuge/linewright/releases/download/latest/Linewright-iPhone-unsigned.ipa">Download for iPhone</a></td><td>An early version, not yet tried on a real phone. Needs iOS 15.4 and a computer with Sideloadly or AltStore to install it.</td></tr>
+    </tbody>
+  </table>
+
+  <h2 id="questions">Questions</h2>
+  <div class="answers">
+    <section><h3>Where are my notes?</h3>
+    <p>On a computer, in the Linewright folder inside Documents. On iPhone, in the Files app. On Android, inside the app, so connect GitHub before you uninstall it.</p></section>
+    <section><h3>Do I need an account?</h3>
+    <p>No. You only need a GitHub account if you want your notes on several devices.</p></section>
+    <section><h3>Does it watch what I write?</h3>
+    <p>No. There’s no tracking, and your notes stay on your device unless you connect GitHub. A video or picture from the web loads from the site it’s on.</p></section>
+    <section><h3>Something went wrong</h3>
+    <p><a href="https://github.com/theamolghuge/linewright/issues">Report it on GitHub</a>, and say which device you’re using.</p></section>
+  </div>
+</main>
+<footer><span id="count"></span><a href="https://github.com/theamolghuge/linewright">See how it’s built</a></footer>
+<script src="page.js" defer></script>
+</body>
+</html>
