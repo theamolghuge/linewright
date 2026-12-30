@@ -1,0 +1,17 @@
+[workspace]
+members = ["core", "src-tauri"]
+resolver = "2"
+
+[profile.dev]
+strip = "none" # Stripped build helpers come out misaligned, and recent macOS refuses to load them.
+debug = false
+incremental = false
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 4
+strip = true
+
+[profile.release.build-override]
+strip = "none"
