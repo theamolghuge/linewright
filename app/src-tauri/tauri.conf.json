@@ -1,0 +1,21 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Linewright",
+  "version": "0.2.0",
+  "identifier": "app.linewright.notes",
+  "build": { "frontendDist": "../dist", "beforeBuildCommand": "npm run build", "beforeDevCommand": "npm run build" },
+  "app": {
+    "windows": [{ "title": "Linewright", "width": 1120, "height": 760, "minWidth": 380, "minHeight": 400, "dragDropEnabled": false, "titleBarStyle": "Overlay", "hiddenTitle": true, "trafficLightPosition": { "x": 16, "y": 24 } }],
+    "security": {
+      "csp": "default-src 'self' ipc: http://ipc.localhost; img-src 'self' asset: http://asset.localhost https: data: blob:; media-src 'self' asset: http://asset.localhost https:; frame-src https://www.youtube-nocookie.com https://player.vimeo.com http://127.0.0.1:*; style-src 'self' 'unsafe-inline'; script-src 'self'",
+      "assetProtocol": { "enable": true, "scope": [] }
+    }
+  },
+  "bundle": {
+    "active": true, "targets": ["app", "dmg", "nsis"], "category": "Productivity", "copyright": "",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "macOS": { "minimumSystemVersion": "12.3", "signingIdentity": "-" },
+    "linux": { "deb": { "depends": ["gstreamer1.0-plugins-base", "gstreamer1.0-plugins-good"] }, "appimage": { "bundleMediaFramework": true } },
+    "iOS": { "minimumSystemVersion": "15.4" }
+  }
+}
